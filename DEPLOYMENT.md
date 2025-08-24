@@ -6,7 +6,7 @@
 1. Go to [vercel.com](https://vercel.com)
 2. Sign up/Login to your account (you can use GitHub, GitLab, or Bitbucket)
 3. Click **"New Project"**
-4. **Drag your entire project folder** into the deployment area
+4. Choose **"Upload"** or drag your entire project folder
 5. Wait for deployment (usually 30-60 seconds)
 6. Your site will be live at a URL like: `https://your-project-name.vercel.app`
 
@@ -33,6 +33,7 @@ your-project/
 ├── style.css       # All styles and animations
 ├── script.js       # JavaScript functionality
 ├── Waves.jpg       # Wave image
+├── vercel.json     # Vercel configuration
 ├── README.md       # Project documentation
 └── DEPLOYMENT.md   # This file
 ```
